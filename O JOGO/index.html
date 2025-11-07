@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Par ou Ímpar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Par ou Ímpar</h1>
+        
+        <div class="game-area">
+            <div class="info-section">
+                <div class="player-info">
+                    <h2>Computador</h2>
+                    <div id="computer-choice" class="choice-display">-</div>
+                    <div id="computer-number" class="number-display">-</div>
+                </div>
+                
+                <div class="vs-divider">VS</div>
+                
+                <div class="player-info">
+                    <h2>Você</h2>
+                    <div id="user-choice" class="choice-display">-</div>
+                    <div id="user-number" class="number-display">-</div>
+                </div>
+            </div>
+            
+            <div class="choice-section">
+                <label>Escolha Par ou Ímpar:</label>
+                <div class="choice-buttons">
+                    <button class="choice-btn" data-choice="par">PAR</button>
+                    <button class="choice-btn" data-choice="ímpar">ÍMPAR</button>
+                </div>
+            </div>
+            
+            <div class="input-section">
+                <label>Escolha seu número:</label>
+                <div class="number-buttons">
+                    <button class="number-btn" data-number="0">0</button>
+                    <button class="number-btn" data-number="1">1</button>
+                    <button class="number-btn" data-number="2">2</button>
+                    <button class="number-btn" data-number="3">3</button>
+                    <button class="number-btn" data-number="4">4</button>
+                    <button class="number-btn" data-number="5">5</button>
+                    <button class="number-btn" data-number="6">6</button>
+                    <button class="number-btn" data-number="7">7</button>
+                    <button class="number-btn" data-number="8">8</button>
+                    <button class="number-btn" data-number="9">9</button>
+                    <button class="number-btn" data-number="10">10</button>
+                </div>
+            </div>
+            
+            <button id="play-button" class="play-button">Jogar</button>
+            <button id="reset-button" class="reset-button">Novo Jogo</button>
+        </div>
+    </div>
+    
+    <div id="result-popup" class="popup-overlay">
+        <div class="popup-content">
+            <button class="popup-close" id="close-popup">&times;</button>
+            <div class="popup-body">
+                <div id="popup-sum-display" class="popup-sum-display">
+                    <span>Soma: </span><span id="popup-sum-value">-</span>
+                </div>
+                <div id="popup-result-message" class="popup-result-message"></div>
+            </div>
+            <div class="popup-footer">
+                <button class="popup-button" id="play-again-btn">Novo Jogo</button>
+                <button class="popup-button popup-button-secondary" id="close-popup-btn">Fechar</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
